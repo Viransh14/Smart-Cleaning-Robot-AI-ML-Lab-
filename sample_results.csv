@@ -1,0 +1,25 @@
+Algorithm,Map,Status,Step limit,Seed,States examined,Unique states,Unique cells,Nodes generated,Peak frontier,Solution moves,Solution cost,Depth limit,Search time (ms)
+Random Search,A - Corridor,SUCCESS,10000,-,39,7,5,39,1,38,38,-,0.2239
+Random Search,B - Weighted loop,SUCCESS,10000,-,78,13,11,78,1,77,153,-,3.4118
+Random Search,D - Blocked dirt,STEP LIMIT,600,-,600,10,6,600,1,-,-,-,9.7739
+Pseudorandom Search,A - Corridor,SUCCESS,10000,42,7,6,5,7,1,6,6,-,0.0392
+Pseudorandom Search,B - Weighted loop,SUCCESS,10000,42,10,10,9,10,1,9,17,-,0.0496
+Pseudorandom Search,D - Blocked dirt,STEP LIMIT,600,42,600,9,6,600,1,-,-,-,5.2182
+BFS (Tree Search),A - Corridor,SUCCESS,10000,-,8,6,5,13,6,4,4,-,0.0627
+BFS (Tree Search),B - Weighted loop,SUCCESS,10000,-,57,15,10,152,96,5,13,-,0.1583
+BFS (Tree Search),D - Blocked dirt,STEP LIMIT,600,-,600,11,6,1449,849,-,-,-,20.503
+BFS (Graph Search),A - Corridor,SUCCESS,10000,-,6,6,5,7,2,4,4,-,0.0334
+BFS (Graph Search),B - Weighted loop,SUCCESS,10000,-,15,15,10,19,6,5,13,-,0.0459
+BFS (Graph Search),C - Maze,SUCCESS,10000,-,50,50,22,53,7,14,14,-,0.1225
+DFS (Tree Search),A - Corridor,SUCCESS,10000,-,5,5,5,8,4,4,4,-,0.019
+DFS (Tree Search),B - Weighted loop,SUCCESS,10000,-,6,6,6,15,10,5,13,-,0.0231
+DFS (Tree Search),D - Blocked dirt,STEP LIMIT,600,-,600,5,5,1500,900,-,-,-,12.3754
+DFS (Graph Search),A - Corridor,SUCCESS,10000,-,5,5,5,6,2,4,4,-,0.0345
+DFS (Graph Search),B - Weighted loop,SUCCESS,10000,-,6,6,6,12,7,5,13,-,0.0225
+DFS (Graph Search),C - Maze,SUCCESS,10000,-,23,23,15,30,8,22,22,-,0.0818
+Uniform Cost Search (UCS),A - Corridor,SUCCESS,10000,-,6,6,5,7,2,4,4,-,0.0919
+Uniform Cost Search (UCS),B - Weighted loop,SUCCESS,10000,-,26,26,12,28,8,9,9,-,0.0895
+Uniform Cost Search (UCS),C - Maze,SUCCESS,10000,-,50,50,22,53,7,14,14,-,2.4987
+Iterative Deepening Search (IDS),A - Corridor,SUCCESS,10000,-,16,6,5,17,2,4,4,4,1.3953
+Iterative Deepening Search (IDS),B - Weighted loop,SUCCESS,10000,-,53,15,10,59,7,5,13,5,0.1597
+Iterative Deepening Search (IDS),C - Maze,SUCCESS,10000,-,506,50,22,509,5,14,14,14,1.9706
